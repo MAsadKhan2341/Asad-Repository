@@ -21,6 +21,8 @@ Version 4.0 | Effective from 1 March 2026 | Owner: Rosa, Finance Manager
 ## Holds
 
 - An account goes on hold when any invoice is more than 60 days overdue, or the balance is more than 10 percent over the credit limit. (4.1)
+- Balance means everything a customer owes, due or not yet due. (Appendix B)
+- Day 60 needs Rosa's decision: 4.1 says more than 60 days overdue, but the reminder schedule in 5.1 says 60. (4.1, 5.1)
 - While an account is on hold, no new orders are delivered on credit. (4.2)
 - The Credit Controller proposes a hold and the Finance Manager approves it; if the limit is above 10,000, the Owner is told the same day. (4.3)
 - Only the Finance Manager may lift a hold, and only when its cause has been cleared or a written payment plan has been agreed. (4.4)
